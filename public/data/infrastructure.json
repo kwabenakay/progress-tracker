@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.187, 5.6037]
+      },
+      "properties": {
+        "id": "proj_001",
+        "name": "Accra-Tema Motorway Rehabilitation",
+        "description": "Major highway rehabilitation project connecting Accra to Tema Port",
+        "status": "In Progress",
+        "completion": "65%",
+        "budget": "$120M",
+        "type": "road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.6163, 6.6885]
+      },
+      "properties": {
+        "id": "proj_002",
+        "name": "Kumasi Airport Expansion",
+        "description": "Expansion of Kumasi International Airport to increase capacity",
+        "status": "Planning",
+        "completion": "20%",
+        "budget": "$95M",
+        "type": "airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.2012, 5.5558]
+      },
+      "properties": {
+        "id": "proj_003",
+        "name": "Kotoka Airport Terminal 3",
+        "description": "New international terminal at Accra's main airport",
+        "status": "Completed",
+        "completion": "100%",
+        "budget": "$250M",
+        "type": "airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.2178, 5.6391]
+      },
+      "properties": {
+        "id": "proj_004",
+        "name": "Eastern Corridor Road",
+        "description": "Construction of roads connecting Eastern Region districts",
+        "status": "In Progress",
+        "completion": "45%",
+        "budget": "$80M",
+        "type": "road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3274, 6.5945]
+      },
+      "properties": {
+        "id": "proj_005",
+        "name": "Sunyani Water Supply Project",
+        "description": "Expansion of water treatment and distribution network",
+        "status": "In Progress",
+        "completion": "70%",
+        "budget": "$45M",
+        "type": "water"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [0.867, 6.1037]
+      },
+      "properties": {
+        "id": "proj_006",
+        "name": "Volta Bridge Maintenance",
+        "description": "Structural assessment and maintenance of Adome Bridge",
+        "status": "Completed",
+        "completion": "100%",
+        "budget": "$12M",
+        "type": "bridge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.0074, 5.6508]
+      },
+      "properties": {
+        "id": "proj_007",
+        "name": "Accra Light Rail (Phase 1)",
+        "description": "First phase of Accra metro rail system",
+        "status": "Planning",
+        "completion": "5%",
+        "budget": "$3.5B",
+        "type": "rail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.8254, 9.4034]
+      },
+      "properties": {
+        "id": "proj_008",
+        "name": "Tamale Interchange Construction",
+        "description": "Multi-level interchange to reduce traffic congestion",
+        "status": "In Progress",
+        "completion": "55%",
+        "budget": "$32M",
+        "type": "road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.7488, 7.9465]
+      },
+      "properties": {
+        "id": "proj_009",
+        "name": "Western North Roads Package",
+        "description": "Rural road construction and rehabilitation in Western North Region",
+        "status": "In Progress",
+        "completion": "38%",
+        "budget": "$67M",
+        "type": "road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.047, 5.7263]
+      },
+      "properties": {
+        "id": "proj_010",
+        "name": "Accra Digital Hub",
+        "description": "Tech park and fiber optic infrastructure for digital economy",
+        "status": "In Progress",
+        "completion": "80%",
+        "budget": "$150M",
+        "type": "digital"
+      }
+    }
+  ]
+}

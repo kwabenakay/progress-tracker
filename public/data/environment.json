@@ -1,0 +1,172 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.187, 5.6037]
+      },
+      "properties": {
+        "id": "aq_001",
+        "name": "Accra Central Monitoring Station",
+        "description": "Air quality monitoring in central Accra business district",
+        "pm25": 42.3,
+        "pm10": 68.5,
+        "no2": 28.7,
+        "status": "Moderate",
+        "type": "air_quality"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.6163, 6.6885]
+      },
+      "properties": {
+        "id": "aq_002",
+        "name": "Kumasi Industrial Zone",
+        "description": "Air quality near manufacturing area",
+        "pm25": 55.8,
+        "pm10": 89.2,
+        "no2": 35.4,
+        "status": "Unhealthy for Sensitive Groups",
+        "type": "air_quality"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.047, 5.7263]
+      },
+      "properties": {
+        "id": "aq_003",
+        "name": "Tema Port Area",
+        "description": "Monitoring station near industrial port",
+        "pm25": 38.1,
+        "pm10": 62.4,
+        "no2": 31.2,
+        "status": "Moderate",
+        "type": "air_quality"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.8254, 9.4034]
+      },
+      "properties": {
+        "id": "aq_004",
+        "name": "Tamale City Center",
+        "description": "Northern region air quality monitoring",
+        "pm25": 32.5,
+        "pm10": 58.3,
+        "no2": 22.1,
+        "status": "Good",
+        "type": "air_quality"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.482, 5.1037]
+      },
+      "properties": {
+        "id": "forest_001",
+        "name": "Kakum National Park",
+        "description": "Protected forest area with biodiversity monitoring",
+        "area_km2": 375,
+        "forest_cover": 92,
+        "deforestation_rate": 0.5,
+        "status": "Protected",
+        "type": "forest"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4893, 6.2154]
+      },
+      "properties": {
+        "id": "forest_002",
+        "name": "Bia National Park",
+        "description": "Western region forest reserve",
+        "area_km2": 306,
+        "forest_cover": 88,
+        "deforestation_rate": 1.2,
+        "status": "Protected",
+        "type": "forest"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.856, 7.8967]
+      },
+      "properties": {
+        "id": "forest_003",
+        "name": "Digya National Park",
+        "description": "Lake Volta area forest and wildlife",
+        "area_km2": 3478,
+        "forest_cover": 65,
+        "deforestation_rate": 2.1,
+        "status": "Degraded",
+        "type": "forest"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.2178, 5.5558]
+      },
+      "properties": {
+        "id": "waste_001",
+        "name": "Kpone Landfill Site",
+        "description": "Major waste management facility for Greater Accra",
+        "capacity_tons": 500000,
+        "daily_intake": 2300,
+        "status": "Operating",
+        "type": "waste"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.632, 6.7015]
+      },
+      "properties": {
+        "id": "waste_002",
+        "name": "Kumasi Composting Plant",
+        "description": "Organic waste composting facility",
+        "capacity_tons": 120000,
+        "daily_intake": 450,
+        "status": "Operating",
+        "type": "waste"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.31, 4.899]
+      },
+      "properties": {
+        "id": "climate_001",
+        "name": "Takoradi Weather Station",
+        "description": "Coastal climate monitoring station",
+        "avg_temp_c": 27.5,
+        "rainfall_mm": 1245,
+        "humidity": 82,
+        "type": "climate"
+      }
+    }
+  ]
+}
